@@ -1,5 +1,4 @@
 <x-app-layout>
-    <!-- HEADER DINAMIS -->
     <div class="flex justify-between items-center mb-10">
         @if(Auth::user()->role == 'admin')
             <div class="flex items-center gap-4">

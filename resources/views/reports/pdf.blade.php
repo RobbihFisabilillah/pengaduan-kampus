@@ -17,7 +17,7 @@
         <thead>
             <tr>
                 <th>No</th>
-                <th>Nama Pelapor</th>
+                <th>Nama Mahasiswa</th>
                 <th>Judul Laporan</th>
                 <th>Kategori</th>
                 <th>Lokasi</th>

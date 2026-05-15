@@ -10,7 +10,6 @@ class Report extends Model
     use HasFactory;
     protected $guarded = [];
 
-    // Relasi ke User (Pelapor)
     public function user()
     {
         return $this->belongsTo(User::class);

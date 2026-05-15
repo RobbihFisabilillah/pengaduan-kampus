@@ -70,13 +70,11 @@ class ReportController extends Controller
     public function update(Request $request, Report $report)
     {
         if (Auth::user()->role == 'admin') {
-            // Admin mengupdate STATUS dan memberikan TANGGAPAN
             $report->update([
                 'status' => $request->status,
                 'tanggapan' => $request->tanggapan
             ]);
         } else {
-            // Mahasiswa hanya update isi laporan jika masih pending
             if($report->status != 'pending') return back();
             $report->update($request->only(['title', 'category', 'location', 'description']));
         }
